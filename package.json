@@ -1,0 +1,10 @@
+{
+  "name": "frieren-chat-prototype",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API 키만 연결하면 바로 돌아가는 AI 캐릭터 채팅 웹 프로토타입",
+  "engines": {
+    "node": ">=18"
+  }
+}
